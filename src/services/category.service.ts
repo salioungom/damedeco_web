@@ -63,7 +63,10 @@ export const categoryService = {
     return safeApiCall(async () => {
       const response = await axios.get<any>(
         `${API_BASE_URL}/api/v1/categories/active`,
-        getAuthHeader()
+        {
+          ...getAuthHeader(),
+          signal: AbortSignal.timeout(5000),
+        }
       );
       return response.data.items || response.data || [];
     });

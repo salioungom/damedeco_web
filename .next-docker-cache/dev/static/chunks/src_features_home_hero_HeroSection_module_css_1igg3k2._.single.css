@@ -1,0 +1,15 @@
+/* [project]/src/features/home/hero/HeroSection.module.css [app-client] (css) */
+.HeroSection-module__ToFzeq__heroSection {
+  position: relative;
+  overflow: hidden;
+}
+
+.HeroSection-module__ToFzeq__entranceItem {
+  will-change: opacity, transform;
+}
+
+.HeroSection-module__ToFzeq__primaryButton {
+  transition: transform .5s cubic-bezier(.65, 0, .35, 1), color .5s cubic-bezier(.65, 0, .35, 1);
+}
+
+/*# sourceMappingURL=src_features_home_hero_HeroSection_module_css_1igg3k2._.single.css.map*/

@@ -33,14 +33,7 @@ const whatsappNumber =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, '') || SITE.phoneTel;
 
 export async function Footer() {
-  const { categories, error } = await getCategories();
-
-  if (error) {
-    console.warn(
-      'Catégories du footer indisponibles :',
-      error.message || 'échec de la récupération des catégories.',
-    );
-  }
+  const { categories } = await getCategories();
 
   const categoryLinks = categories
     .slice(0, MAX_CATEGORIES)
