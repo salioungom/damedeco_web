@@ -4,6 +4,7 @@ import { memo, useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useAuth } from '../contexts/AuthContext';
+import { useLogout } from '@/hooks/useLogout';
 import {
   AppBar,
   Toolbar,
@@ -343,7 +344,8 @@ export function Navigation() {
   const theme = useTheme();
   const isMobile = useMediaQuery(theme.breakpoints.down('md'));
 
-  const { user, logout, loading: authLoading } = useAuth();
+  const { user, loading: authLoading } = useAuth();
+  const handleLogout = useLogout();
   const isAdmin = useStore((s) => s.isAdmin);
   const toggleAdmin = useStore((s) => s.toggleAdmin);
   const cart = useStore((s) => s.cart);
@@ -511,7 +513,7 @@ export function Navigation() {
           <ListItem disablePadding>
             <ListItemButton
               component={Link}
-              href={user ? '/account' : '/login'}
+              href={user ? (user.role === 'client' ? '/account' : user.role === 'admin' ? '/dashboard' : '/dashboards') : '/login'}
               onClick={() => setMobileOpen(false)}
               sx={mobileDrawerSecondaryLinkSx}
             >
@@ -521,6 +523,22 @@ export function Navigation() {
               <ListItemText primary={user ? 'Mon compte' : 'Suivre ma commande'} />
             </ListItemButton>
           </ListItem>
+          {user && (
+            <ListItem disablePadding>
+              <ListItemButton
+                onClick={async () => {
+                  setMobileOpen(false);
+                  await handleLogout({ redirectTo: '/' });
+                }}
+                sx={mobileDrawerSecondaryLinkSx}
+              >
+                <ListItemIcon>
+                  <LogoutOutlined sx={{ fontSize: '20px' }} strokeWidth={1.5} />
+                </ListItemIcon>
+                <ListItemText primary="Déconnexion" />
+              </ListItemButton>
+            </ListItem>
+          )}
         </List>
       </Box>
 
@@ -536,7 +554,7 @@ export function Navigation() {
             </Typography>
             <Button
               component={Link}
-              href="/account"
+              href={user.role === 'client' ? '/account' : user.role === 'admin' ? '/dashboard' : '/dashboards'}
               onClick={() => setMobileOpen(false)}
               sx={mobileDrawerAccountLinkSx}
             >
@@ -835,7 +853,7 @@ export function Navigation() {
               onClick={async () => {
                 closeProfileMenu();
                 if ('action' in item && item.action === 'logout') {
-                  await logout();
+                  await handleLogout({ redirectTo: '/' });
                 } else if ('path' in item && item.path) {
                   router.push(item.path);
                 }

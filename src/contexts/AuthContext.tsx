@@ -352,7 +352,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
                 roles: [],
                 status: 'unauthenticated',
             });
-            
+
             router.push('/login');
         }
     }, [getStoredToken, clearStoredTokens, updateAuthState, router]);
