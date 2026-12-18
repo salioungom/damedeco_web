@@ -85,9 +85,9 @@ export function CheckoutRecap({ items, onContinue, onBackToCart, shippingLoading
   return (
     <Box sx={{ minHeight: '100vh', bgcolor: 'background.default' }}>
       <Container maxWidth="lg" sx={{ py: { xs: 3, sm: 3.5, md: 4, lg: 5 } }}>
-        <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', lg: '2fr 1fr' }, gap: { xs: 3, sm: 3.5, md: 4 } }}>
+        <Box sx={{ display: 'grid', gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: 'minmax(0, 2fr) minmax(0, 1fr)' }, gap: { xs: 3, sm: 3.5, md: 4 } }}>
           {/* Liste des articles */}
-          <Box>
+          <Box sx={{ minWidth: 0 }}>
             <Typography variant="h6" sx={{ fontWeight: 700, mb: { xs: 2, sm: 2.5, md: 3 }, fontSize: { xs: 18, sm: 19, md: 20 } }}>
               {items.length} article{items.length > 1 ? 's' : ''}
             </Typography>
@@ -112,6 +112,7 @@ export function CheckoutRecap({ items, onContinue, onBackToCart, shippingLoading
                       bgcolor: 'background.paper',
                       border: `1px solid ${alpha(theme.palette.divider, 0.8)}`,
                       transition: 'all 0.2s ease',
+                      minWidth: 0,
                       '&:hover': {
                         borderColor: alpha(brandBlue, 0.3),
                       },
@@ -137,8 +138,20 @@ export function CheckoutRecap({ items, onContinue, onBackToCart, shippingLoading
 
                     <Box sx={{ flex: 1, minWidth: 0 }}>
                       <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: { xs: 0.75, sm: 1 } }}>
-                        <Box sx={{ minWidth: 0 }}>
-                          <Typography variant="subtitle1" noWrap sx={{ fontWeight: 600, fontSize: { xs: 14, sm: 15, md: 16 } }}>
+                        <Box sx={{ flex: 1, minWidth: 0 }}>
+                          <Typography
+                            variant="subtitle1"
+                            sx={{
+                              fontWeight: 600,
+                              fontSize: { xs: 14, sm: 15, md: 16 },
+                              overflowWrap: 'anywhere',
+                              display: '-webkit-box',
+                              WebkitBoxOrient: 'vertical',
+                              WebkitLineClamp: 2,
+                              overflow: 'hidden',
+                              lineHeight: 1.35,
+                            }}
+                          >
                             {item.product.name}
                           </Typography>
                         </Box>
@@ -191,7 +204,7 @@ export function CheckoutRecap({ items, onContinue, onBackToCart, shippingLoading
                           </ClientOnly>
                         </Box>
 
-                        <Typography variant="subtitle1" color="primary" sx={{ fontWeight: 700, fontSize: { xs: 14, sm: 15, md: 16 } }}>
+                        <Typography variant="subtitle1" color="primary" sx={{ fontWeight: 700, fontSize: { xs: 14, sm: 15, md: 16 }, flexShrink: 0, whiteSpace: 'nowrap' }}>
                           {formatFcfa(lineTotal)}
                         </Typography>
                       </Box>
@@ -203,7 +216,7 @@ export function CheckoutRecap({ items, onContinue, onBackToCart, shippingLoading
           </Box>
 
           {/* Résumé */}
-          <Box>
+          <Box sx={{ minWidth: 0 }}>
             <Box
               sx={{
                 p: { xs: 2.5, sm: 3, md: 3.5 },
