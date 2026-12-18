@@ -3,7 +3,9 @@ import nextConfig from 'eslint-config-next';
 const config = [
   ...nextConfig,
   {
-    ignores: ['node_modules/**', '.next/**', 'dist/**'],
+    ignores: ['node_modules/**', '.next/**', '.next-docker-cache/**', 'dist/**', 'out/**'],
+  },
+  {
     rules: {
       'react/no-unescaped-entities': 'off',
       '@next/next/no-img-element': 'off',

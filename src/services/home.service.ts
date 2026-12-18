@@ -26,7 +26,10 @@ export const homeService = {
     return safeApiCall(async () => {
       const response = await axios.get(
         `${API_BASE_URL}/api/v1/categories/active`,
-        getAuthHeader()
+        {
+          ...getAuthHeader(),
+          signal: AbortSignal.timeout(5000),
+        }
       );
       // L'API retourne { items: Category[] }
       const apiCategories = response.data.items || response.data || [];

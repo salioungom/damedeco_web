@@ -1,0 +1,191 @@
+{"timestamp":"00:00:11.637","source":"Server","level":"LOG","message":"○ Compiling proxy ..."}
+{"timestamp":"00:00:14.125","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:17.662","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:35.701","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:00:35.701","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T12:54:07.240Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:00:35.701","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T12:54:08.334Z GET /api/v1/cartitems/guest/cart 200 (1094ms)"}
+{"timestamp":"00:00:41.565","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:00:43.389","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:01:14.495","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:01:14.502","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T12:54:50.006Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:01:21.048","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:01:21.571","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T12:54:50.761Z GET /api/v1/cartitems/guest/cart 200 (755ms)"}
+{"timestamp":"00:01:35.071","source":"Server","level":"LOG","message":"✓ Finished writing to filesystem cache in 10.2s"}
+{"timestamp":"00:01:35.341","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:02:06.528","source":"Browser","level":"LOG","message":"[CART] Guest session restored — 74ce3067..."}
+{"timestamp":"00:02:06.529","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T12:55:41.894Z GET /health"}
+{"timestamp":"00:02:06.529","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T12:55:41.894Z GET /health"}
+{"timestamp":"00:02:06.529","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T12:55:41.981Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:02:06.529","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T12:55:42.203Z GET /health 200 (309ms)"}
+{"timestamp":"00:02:06.529","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T12:55:42.204Z GET /health 200 (310ms)"}
+{"timestamp":"00:09:01.189","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T12:55:42.371Z GET /api/v1/cartitems/guest/cart 200 (390ms)"}
+{"timestamp":"00:09:01.189","source":"Browser","level":"LOG","message":"[CART] Cart loaded — 0 item(s)"}
+{"timestamp":"00:09:01.189","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:09:01.189","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:02:36.783Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:09:02.705","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:02:37.041Z GET /api/v1/cartitems/guest/cart 200 (258ms)"}
+{"timestamp":"00:12:11.533","source":"Server","level":"LOG","message":"✓ Compiled in 2.4s"}
+{"timestamp":"00:12:16.663","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:12:16.949","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:14:29.742","source":"Server","level":"LOG","message":"✓ Compiled in 718ms"}
+{"timestamp":"00:14:30.452","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:14:30.690","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:14:50.061","source":"Server","level":"LOG","message":"✓ Compiled in 331ms"}
+{"timestamp":"00:14:54.690","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:14:54.938","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:16:02.670","source":"Server","level":"LOG","message":"✓ Compiled in 217ms"}
+{"timestamp":"00:16:04.076","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:16:04.360","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:17:28.352","source":"Server","level":"LOG","message":"✓ Compiled in 958ms"}
+{"timestamp":"00:17:34.592","source":"Server","level":"LOG","message":"✓ Compiled in 171ms"}
+{"timestamp":"00:18:51.519","source":"Browser","level":"ERROR","message":"./src/components/ProductCard.tsx:592:13\nError: Expected '</', got '{'\n  590 |             </Box>\n  591 |\n> 592 |             {hasDiscount && (\n      |             ^\n  593 |               <Typography variant=\"body2\" component=\"p\" sx={homeProductSavingsSx}>\n  594 |                 Économisez{' '}\n  595 |                 <Box component=\"span\" sx={homeProductMoneySx}>\n\nParsing ecmascript source code failed\n\nImport traces:\n  Client Component Browser:\n    ./src/components/ProductCard.tsx [Client Component Browser]\n    ./src/components/HomePage.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component]\n\n  Client Component SSR:\n    ./src/components/ProductCard.tsx [Client Component SSR]\n    ./src/components/HomePage.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component] "}
+{"timestamp":"00:18:51.522","source":"Server","level":"ERROR","message":"[browser] \"./src/components/ProductCard.tsx:592:13\\nError: Expected '</', got '{'\\n  590 |             </Box>\\n  591 |\\n> 592 |             {hasDiscount && (\\n      |             ^\\n  593 |               <Typography variant=\\\"body2\\\" component=\\\"p\\\" sx={homeProductSavingsSx}>\\n  594 |                 Économisez{' '}\\n  595 |                 <Box component=\\\"span\\\" sx={homeProductMoneySx}>\\n\\nParsing ecmascript source code failed\\n\\nImport traces:\\n  Client Component Browser:\\n    ./src/components/ProductCard.tsx [Client Component Browser]\\n    ./src/components/HomePage.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\\n\\n  Client Component SSR:\\n    ./src/components/ProductCard.tsx [Client Component SSR]\\n    ./src/components/HomePage.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\" \"\""}
+{"timestamp":"00:18:51.524","source":"Browser","level":"ERROR","message":"./src/components/ProductCard.tsx:592:13\nError: Expected '</', got '{'\n  590 |             </Box>\n  591 |\n> 592 |             {hasDiscount && (\n      |             ^\n  593 |               <Typography variant=\"body2\" component=\"p\" sx={homeProductSavingsSx}>\n  594 |                 Économisez{' '}\n  595 |                 <Box component=\"span\" sx={homeProductMoneySx}>\n\nParsing ecmascript source code failed\n\nImport traces:\n  Client Component Browser:\n    ./src/components/ProductCard.tsx [Client Component Browser]\n    ./src/components/HomePage.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component]\n\n  Client Component SSR:\n    ./src/components/ProductCard.tsx [Client Component SSR]\n    ./src/components/HomePage.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component] "}
+{"timestamp":"00:18:51.526","source":"Server","level":"ERROR","message":"[browser] \"./src/components/ProductCard.tsx:592:13\\nError: Expected '</', got '{'\\n  590 |             </Box>\\n  591 |\\n> 592 |             {hasDiscount && (\\n      |             ^\\n  593 |               <Typography variant=\\\"body2\\\" component=\\\"p\\\" sx={homeProductSavingsSx}>\\n  594 |                 Économisez{' '}\\n  595 |                 <Box component=\\\"span\\\" sx={homeProductMoneySx}>\\n\\nParsing ecmascript source code failed\\n\\nImport traces:\\n  Client Component Browser:\\n    ./src/components/ProductCard.tsx [Client Component Browser]\\n    ./src/components/HomePage.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\\n\\n  Client Component SSR:\\n    ./src/components/ProductCard.tsx [Client Component SSR]\\n    ./src/components/HomePage.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\" \"\""}
+{"timestamp":"00:18:51.782","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:18:51.782","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:12:27.040Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:18:51.783","source":"Browser","level":"ERROR","message":"./src/components/ProductCard.tsx:592:13\nError: Expected '</', got '{'\n  590 |             </Box>\n  591 |\n> 592 |             {hasDiscount && (\n      |             ^\n  593 |               <Typography variant=\"body2\" component=\"p\" sx={homeProductSavingsSx}>\n  594 |                 Économisez{' '}\n  595 |                 <Box component=\"span\" sx={homeProductMoneySx}>\n\nParsing ecmascript source code failed\n\nImport traces:\n  Client Component Browser:\n    ./src/components/ProductCard.tsx [Client Component Browser]\n    ./src/components/HomePage.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component]\n\n  Client Component SSR:\n    ./src/components/ProductCard.tsx [Client Component SSR]\n    ./src/components/HomePage.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component] "}
+{"timestamp":"00:18:51.787","source":"Server","level":"ERROR","message":"[browser] \"./src/components/ProductCard.tsx:592:13\\nError: Expected '</', got '{'\\n  590 |             </Box>\\n  591 |\\n> 592 |             {hasDiscount && (\\n      |             ^\\n  593 |               <Typography variant=\\\"body2\\\" component=\\\"p\\\" sx={homeProductSavingsSx}>\\n  594 |                 Économisez{' '}\\n  595 |                 <Box component=\\\"span\\\" sx={homeProductMoneySx}>\\n\\nParsing ecmascript source code failed\\n\\nImport traces:\\n  Client Component Browser:\\n    ./src/components/ProductCard.tsx [Client Component Browser]\\n    ./src/components/HomePage.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\\n\\n  Client Component SSR:\\n    ./src/components/ProductCard.tsx [Client Component SSR]\\n    ./src/components/HomePage.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\" \"\""}
+{"timestamp":"00:18:52.935","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:12:27.668Z GET /api/v1/cartitems/guest/cart 200 (628ms)"}
+{"timestamp":"00:22:59.616","source":"Server","level":"LOG","message":"✓ Compiled in 695ms"}
+{"timestamp":"00:23:01.146","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:23:01.680","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:23:25.966","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:23:25.966","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:16:59.058Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:23:25.966","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:16:59.703Z GET /api/v1/cartitems/guest/cart 200 (645ms)"}
+{"timestamp":"00:24:44.680","source":"Server","level":"LOG","message":"✓ Compiled in 316ms"}
+{"timestamp":"00:25:01.061","source":"Server","level":"LOG","message":"✓ Compiled in 270ms"}
+{"timestamp":"00:25:04.004","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:25:04.248","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:27:57.670","source":"Server","level":"LOG","message":"✓ Compiled in 182ms"}
+{"timestamp":"00:27:58.243","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:27:58.568","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:30:02.908","source":"Server","level":"LOG","message":"✓ Compiled in 476ms"}
+{"timestamp":"00:30:03.461","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:30:03.741","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:30:09.290","source":"Server","level":"LOG","message":"✓ Compiled in 334ms"}
+{"timestamp":"00:30:11.584","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:30:11.916","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:30:21.927","source":"Server","level":"LOG","message":"✓ Compiled in 324ms"}
+{"timestamp":"00:30:22.147","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:30:22.370","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:30:48.571","source":"Server","level":"LOG","message":"✓ Compiled in 280ms"}
+{"timestamp":"00:30:48.880","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:30:49.078","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:31:05.351","source":"Server","level":"LOG","message":"✓ Compiled in 495ms"}
+{"timestamp":"00:31:05.579","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:31:05.827","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:31:19.241","source":"Server","level":"LOG","message":"✓ Compiled in 353ms"}
+{"timestamp":"00:31:19.609","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:31:19.821","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:31:59.512","source":"Server","level":"LOG","message":"✓ Compiled in 310ms"}
+{"timestamp":"00:32:01.132","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:32:01.367","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:32:16.593","source":"Browser","level":"ERROR","message":"./src/components/ProductCard.tsx:592:13\nError: Expected '</', got '{'\n  590 |             </Box>\n  591 |\n> 592 |             {hasDiscount && (\n      |             ^\n  593 |               <Typography variant=\"body2\" component=\"p\" sx={homeProductSavingsSx}>\n  594 |                 Économisez{' '}\n  595 |                 <Box component=\"span\" sx={homeProductMoneySx}>\n\nParsing ecmascript source code failed\n\nImport traces:\n  Client Component Browser:\n    ./src/components/ProductCard.tsx [Client Component Browser]\n    ./src/components/HomePage.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component]\n\n  Client Component SSR:\n    ./src/components/ProductCard.tsx [Client Component SSR]\n    ./src/components/HomePage.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component] "}
+{"timestamp":"00:32:16.595","source":"Server","level":"ERROR","message":"[browser] \"./src/components/ProductCard.tsx:592:13\\nError: Expected '</', got '{'\\n  590 |             </Box>\\n  591 |\\n> 592 |             {hasDiscount && (\\n      |             ^\\n  593 |               <Typography variant=\\\"body2\\\" component=\\\"p\\\" sx={homeProductSavingsSx}>\\n  594 |                 Économisez{' '}\\n  595 |                 <Box component=\\\"span\\\" sx={homeProductMoneySx}>\\n\\nParsing ecmascript source code failed\\n\\nImport traces:\\n  Client Component Browser:\\n    ./src/components/ProductCard.tsx [Client Component Browser]\\n    ./src/components/HomePage.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\\n\\n  Client Component SSR:\\n    ./src/components/ProductCard.tsx [Client Component SSR]\\n    ./src/components/HomePage.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\" \"\""}
+{"timestamp":"00:32:16.596","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:32:16.597","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:25:51.789Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:32:17.683","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:25:52.433Z GET /api/v1/cartitems/guest/cart 200 (644ms)"}
+{"timestamp":"00:40:42.782","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:40:42.782","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:34:18.324Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:40:43.621","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:34:18.758Z GET /api/v1/cartitems/guest/cart 200 (434ms)"}
+{"timestamp":"00:41:46.830","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:41:46.830","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:35:22.603Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:41:48.629","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:35:23.116Z GET /api/v1/cartitems/guest/cart 200 (513ms)"}
+{"timestamp":"00:41:49.394","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:41:51.268","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:41:52.221","source":"Server","level":"ERROR","message":"⨯ ReferenceError: mergeSx is not defined"}
+{"timestamp":"00:42:14.345","source":"Browser","level":"LOG","message":"[CART] Guest session restored — 74ce3067..."}
+{"timestamp":"00:42:14.345","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:35:48.982Z GET /health"}
+{"timestamp":"00:42:14.345","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:35:49.003Z GET /health"}
+{"timestamp":"00:42:14.345","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:35:49.100Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:42:15.904","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:35:50.198Z GET /health 200 (1216ms)"}
+{"timestamp":"00:42:15.904","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:35:50.222Z GET /health 200 (1219ms)"}
+{"timestamp":"00:42:15.904","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:35:50.226Z GET /api/v1/cartitems/guest/cart 200 (1126ms)"}
+{"timestamp":"00:42:15.904","source":"Browser","level":"LOG","message":"[CART] Cart loaded — 0 item(s)"}
+{"timestamp":"00:45:05.577","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:45:05.577","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:38:41.226Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:45:07.852","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:38:41.699Z GET /api/v1/cartitems/guest/cart 200 (473ms)"}
+{"timestamp":"00:48:01.973","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:48:01.973","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:41:37.730Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:48:03.496","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:41:37.906Z GET /api/v1/cartitems/guest/cart 200 (203ms)"}
+{"timestamp":"00:48:04.587","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:48:06.073","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:48:06.590","source":"Server","level":"ERROR","message":"⨯ ReferenceError: mergeSx is not defined"}
+{"timestamp":"00:48:25.780","source":"Browser","level":"LOG","message":"[CART] Guest session restored — 74ce3067..."}
+{"timestamp":"00:48:25.780","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:42:00.429Z GET /health"}
+{"timestamp":"00:48:25.780","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:42:00.433Z GET /health"}
+{"timestamp":"00:48:25.780","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:42:00.478Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:48:25.780","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:42:01.606Z GET /health 200 (1178ms)"}
+{"timestamp":"00:48:39.764","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:42:01.623Z GET /health 200 (1190ms)"}
+{"timestamp":"00:48:39.764","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:42:01.628Z GET /api/v1/cartitems/guest/cart 200 (1150ms)"}
+{"timestamp":"00:48:39.764","source":"Browser","level":"LOG","message":"[CART] Cart loaded — 0 item(s)"}
+{"timestamp":"00:48:39.764","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:52:33.587","source":"Server","level":"LOG","message":"✓ Compiled in 2.7s"}
+{"timestamp":"00:52:33.896","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:52:34.111","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:53:44.429","source":"Server","level":"LOG","message":"✓ Compiled in 920ms"}
+{"timestamp":"00:53:44.740","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:53:45.009","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:54:48.692","source":"Server","level":"LOG","message":"✓ Compiled in 698ms"}
+{"timestamp":"00:54:48.898","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:54:49.093","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:59:48.112","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"00:59:48.112","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:53:23.936Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:59:48.265","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"00:59:49.209","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:53:24.093Z GET /api/v1/cartitems/guest/cart 200 (157ms)"}
+{"timestamp":"00:59:49.320","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"00:59:58.270","source":"Browser","level":"LOG","message":"[CART] Guest session restored — 74ce3067..."}
+{"timestamp":"00:59:58.270","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:53:33.801Z GET /health"}
+{"timestamp":"00:59:58.270","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:53:33.802Z GET /health"}
+{"timestamp":"00:59:58.270","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T13:53:33.854Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"00:59:58.270","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:53:33.944Z GET /health 200 (143ms)"}
+{"timestamp":"00:59:58.270","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:53:33.946Z GET /health 200 (145ms)"}
+{"timestamp":"00:59:58.460","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T13:53:34.123Z GET /api/v1/cartitems/guest/cart 200 (270ms)"}
+{"timestamp":"00:59:58.460","source":"Browser","level":"LOG","message":"[CART] Cart loaded — 0 item(s)"}
+{"timestamp":"01:00:26.716","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"01:00:26.716","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T14:33:51.841Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"01:00:26.716","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T14:33:52.009Z GET /api/v1/cartitems/guest/cart 200 (169ms)"}
+{"timestamp":"01:02:28.734","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"01:02:28.734","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T14:35:55.020Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"01:02:29.727","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T14:35:55.203Z GET /api/v1/cartitems/guest/cart 200 (183ms)"}
+{"timestamp":"01:06:41.001","source":"Server","level":"LOG","message":"✓ Compiled in 267ms"}
+{"timestamp":"01:07:12.903","source":"Browser","level":"ERROR","message":"./src/components/ProductCard.tsx:66:20\nError: An object member cannot be declared optional\n  64 | const StyledCard = muiStyled(Card, {\n  65 |   shouldForwardProp: (prop: string) => !['elevationHover', 'isMobile', 'component'].includ...\n> 66 | })<{ elevationHover?: number; isMobile?: boolean; component?: React.ElementType }>(({ them...\n     |                    ^\n  67 |   height: '100%',\n  68 |   display: 'flex',\n  69 |   flexDirection: 'column',\n\nParsing ecmascript source code failed\n\nImport traces:\n  Client Component Browser:\n    ./src/components/ProductCard.tsx [Client Component Browser]\n    ./src/components/HomePage.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component]\n\n  Client Component SSR:\n    ./src/components/ProductCard.tsx [Client Component SSR]\n    ./src/components/HomePage.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component] "}
+{"timestamp":"01:07:12.907","source":"Server","level":"ERROR","message":"[browser] \"./src/components/ProductCard.tsx:66:20\\nError: An object member cannot be declared optional\\n  64 | const StyledCard = muiStyled(Card, {\\n  65 |   shouldForwardProp: (prop: string) => !['elevationHover', 'isMobile', 'component'].includ...\\n> 66 | })<{ elevationHover?: number; isMobile?: boolean; component?: React.ElementType }>(({ them...\\n     |                    ^\\n  67 |   height: '100%',\\n  68 |   display: 'flex',\\n  69 |   flexDirection: 'column',\\n\\nParsing ecmascript source code failed\\n\\nImport traces:\\n  Client Component Browser:\\n    ./src/components/ProductCard.tsx [Client Component Browser]\\n    ./src/components/HomePage.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\\n\\n  Client Component SSR:\\n    ./src/components/ProductCard.tsx [Client Component SSR]\\n    ./src/components/HomePage.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\" \"\""}
+{"timestamp":"01:07:12.908","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"01:07:12.909","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T14:40:39.095Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"01:07:17.805","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T14:40:41.273Z GET /api/v1/cartitems/guest/cart 200 (2179ms)"}
+{"timestamp":"01:07:25.296","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"01:10:48.136","source":"Server","level":"LOG","message":"✓ Compiled in 355ms"}
+{"timestamp":"01:10:52.770","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"01:10:53.063","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"01:13:05.940","source":"Server","level":"LOG","message":"✓ Compiled in 208ms"}
+{"timestamp":"01:13:06.158","source":"Browser","level":"ERROR","message":"./src/components/ProductCard.tsx:66:20\nError: An object member cannot be declared optional\n  64 | const StyledCard = muiStyled(Card, {\n  65 |   shouldForwardProp: (prop: string) => !['elevationHover', 'isMobile', 'component'].includ...\n> 66 | })<{ elevationHover?: number; isMobile?: boolean; component?: React.ElementType }>(({ them...\n     |                    ^\n  67 |   height: '100%',\n  68 |   display: 'flex',\n  69 |   flexDirection: 'column',\n\nParsing ecmascript source code failed\n\nImport traces:\n  Client Component Browser:\n    ./src/components/ProductCard.tsx [Client Component Browser]\n    ./src/components/HomePage.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Client Component Browser]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component]\n\n  Client Component SSR:\n    ./src/components/ProductCard.tsx [Client Component SSR]\n    ./src/components/HomePage.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Client Component SSR]\n    ./src/components/HomePageClient.tsx [Server Component]\n    ./src/app/page.tsx [Server Component] "}
+{"timestamp":"01:13:06.160","source":"Server","level":"ERROR","message":"[browser] \"./src/components/ProductCard.tsx:66:20\\nError: An object member cannot be declared optional\\n  64 | const StyledCard = muiStyled(Card, {\\n  65 |   shouldForwardProp: (prop: string) => !['elevationHover', 'isMobile', 'component'].includ...\\n> 66 | })<{ elevationHover?: number; isMobile?: boolean; component?: React.ElementType }>(({ them...\\n     |                    ^\\n  67 |   height: '100%',\\n  68 |   display: 'flex',\\n  69 |   flexDirection: 'column',\\n\\nParsing ecmascript source code failed\\n\\nImport traces:\\n  Client Component Browser:\\n    ./src/components/ProductCard.tsx [Client Component Browser]\\n    ./src/components/HomePage.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Client Component Browser]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\\n\\n  Client Component SSR:\\n    ./src/components/ProductCard.tsx [Client Component SSR]\\n    ./src/components/HomePage.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Client Component SSR]\\n    ./src/components/HomePageClient.tsx [Server Component]\\n    ./src/app/page.tsx [Server Component]\" \"\""}
+{"timestamp":"01:14:49.596","source":"Server","level":"LOG","message":"✓ Compiled in 373ms"}
+{"timestamp":"01:14:51.638","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"01:14:51.890","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"01:15:05.583","source":"Server","level":"LOG","message":"✓ Compiled in 252ms"}
+{"timestamp":"01:15:09.660","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"01:15:09.896","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"01:26:58.353","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"01:26:58.354","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T15:00:24.707Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"01:26:58.628","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T15:00:24.889Z GET /api/v1/cartitems/guest/cart 200 (182ms)"}
+{"timestamp":"01:41:24.734","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"01:41:24.734","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T15:14:51.995Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"01:41:25.001","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T15:14:52.128Z GET /api/v1/cartitems/guest/cart 200 (133ms)"}
+{"timestamp":"02:43:33.045","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"02:43:33.045","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T16:17:00.402Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"02:43:33.369","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T16:17:00.525Z GET /api/v1/cartitems/guest/cart 200 (123ms)"}
+{"timestamp":"02:43:38.886","source":"Server","level":"LOG","message":"📡 Envoi de la requête produits: {}"}
+{"timestamp":"02:43:39.985","source":"Server","level":"LOG","message":"📥 Réponse reçue: {}"}
+{"timestamp":"02:43:49.652","source":"Browser","level":"LOG","message":"[CART] Guest session restored — 74ce3067..."}
+{"timestamp":"02:43:49.652","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T16:17:16.677Z GET /health"}
+{"timestamp":"02:43:49.652","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T16:17:16.680Z GET /health"}
+{"timestamp":"02:43:49.652","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T16:17:16.721Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"02:43:49.652","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T16:17:16.823Z GET /health 200 (145ms)"}
+{"timestamp":"02:43:49.652","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T16:17:16.827Z GET /health 200 (147ms)"}
+{"timestamp":"02:43:49.834","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T16:17:17.053Z GET /api/v1/cartitems/guest/cart 200 (332ms)"}
+{"timestamp":"02:43:49.834","source":"Browser","level":"LOG","message":"[CART] Cart loaded — 0 item(s)"}
+{"timestamp":"02:45:29.098","source":"Browser","level":"LOG","message":"[CART] Window focused — syncing cart"}
+{"timestamp":"02:45:29.099","source":"Browser","level":"LOG","message":"📤 API REQUEST 2026-11-08T16:18:56.416Z GET /api/v1/cartitems/guest/cart"}
+{"timestamp":"02:45:29.329","source":"Browser","level":"LOG","message":"📥 API RESPONSE 2026-11-08T16:18:56.523Z GET /api/v1/cartitems/guest/cart 200 (107ms)"}

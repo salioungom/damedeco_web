@@ -1,0 +1,5 @@
+(globalThis["TURBOPACK_CHUNK_LISTS"] || (globalThis["TURBOPACK_CHUNK_LISTS"] = [])).push({
+    script: typeof document === "object" ? document.currentScript : undefined,
+    chunks: ["static/chunks/src_services_0v-aqjw._.js","static/chunks/[root-of-the-server]__175yx3t._.js","static/chunks/03s2_next_0b2r_om._.js","static/chunks/04ap_@mui_utils_0x-z_nl._.js","static/chunks/1p71_@mui_system_0tt0_02._.js","static/chunks/155-_@mui_material_styles_0bswcrk._.js","static/chunks/155-_@mui_material_1ap05y5._.js","static/chunks/15f__axios_lib_0mc25-8._.js","static/chunks/0weq_@popperjs_core_lib_0scis9k._.js","static/chunks/node_modules__pnpm_0l6qk7t._.js","static/chunks/[next]_internal_font_google_1o8vtmo._.css","static/chunks/node_modules__pnpm_0eq--4w._.js","static/chunks/src_app_loading_tsx_13vs6ez._.js","static/chunks/src_app_not-found_tsx_1ki655v._.js","static/chunks/src_18jc9r6._.js","static/chunks/node_modules__pnpm_0-7qjxp._.js","static/chunks/src_02rcdnb._.css","static/chunks/src_lib_authUtils_ts_1afy08_._.js","static/chunks/src_services_order_service_ts_1id9psw._.js","static/chunks/src_lib_authUtils_ts_061db-v._.js"],
+    source: "entry"
+});
