@@ -36,7 +36,7 @@ export function BrandMark({
         flexShrink: 0,
       }}
     >
-      DS
+      DD
     </Box>
   );
 }
