@@ -13,7 +13,7 @@ export function FooterBrand() {
     <Box>
       <Box sx={brandStackSx}>
         <Box aria-hidden="true" sx={brandMarkSx}>
-          DS
+          DD
         </Box>
         <Box>
           <Typography component="p" sx={brandNameSx}>
